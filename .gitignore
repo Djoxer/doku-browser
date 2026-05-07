@@ -1,0 +1,11 @@
+# Eigene Dokus nicht ins Repo — docs/ bleibt lokal
+docs/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
